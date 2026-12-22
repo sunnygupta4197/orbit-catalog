@@ -1,0 +1,37 @@
+{
+  "schema": 2,
+  "id": "postgresql",
+  "kind": "database",
+  "name": "PostgreSQL",
+  "website": "https://www.postgresql.org",
+  "description": "The PostgreSQL database server.",
+  "license": "PostgreSQL",
+  "system": [
+    {
+      "name": "Visual C++ Redistributable 2015-2022 (x64)",
+      "why": "The PostgreSQL binaries for Windows need it.",
+      "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "platforms": [
+        "windows-x64"
+      ]
+    }
+  ],
+  "versions": {
+    "17.7": {
+      "channel": "17",
+      "builds": {
+        "windows-x64": {
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-17.7-1-windows-x64-binaries.zip",
+          "sha256": "2aacc055d9bac49763ac0164759c13866bc0235123d7ffdbb6a6aaa20dc25d9a",
+          "format": "zip",
+          "skip": [
+            "pgsql/pgAdmin 4",
+            "pgsql/StackBuilder",
+            "pgsql/doc",
+            "pgsql/include"
+          ]
+        }
+      }
+    }
+  }
+}

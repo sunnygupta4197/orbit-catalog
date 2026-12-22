@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "generated": "2026-12-22T11:17:04Z",
+  "tools": [
+    {
+      "id": "adminer",
+      "file": "tools/adminer.json",
+      "sha256": "7ce88db960c07a038532a3e42c28b2590bc7334bff7e2f8552b51d8b0803e88e"
+    },
+    {
+      "id": "apache",
+      "file": "tools/apache.json",
+      "sha256": "af510981c0e4defc3470e7a23a7083eda17ddf74b5964a8f8a9f9d627faa1fda"
+    },
+    {
+      "id": "composer",
+      "file": "tools/composer.json",
+      "sha256": "13f2366a92e476a21fb08050652acd4a07e05838b85f446757e2e6b8222c4de8"
+    },
+    {
+      "id": "mariadb",
+      "file": "tools/mariadb.json",
+      "sha256": "af28acaafff4865e579acecaadbd5e17cd68d2a5da6460a6dff313ebd585a263"
+    },
+    {
+      "id": "mysql",
+      "file": "tools/mysql.json",
+      "sha256": "2b7cec65ac26d70358111b871accb60312ba92b19af1e2ae6ca2f4b8e06c7cc0"
+    },
+    {
+      "id": "nginx",
+      "file": "tools/nginx.json",
+      "sha256": "da573461cf5495e5f58dae564f8e114f81003188bb3aaad157dc2d36c426b13d"
+    },
+    {
+      "id": "php",
+      "file": "tools/php.json",
+      "sha256": "edd3ef139270b56e236d5d6f5e864b43dceebe7b0a76f28b2871be0594381194"
+    },
+    {
+      "id": "phpmyadmin",
+      "file": "tools/phpmyadmin.json",
+      "sha256": "84fc0571f4fc104900c0aa762a28f5768b4ba01a525d1a0ae11d35bb18b4aa47"
+    },
+    {
+      "id": "postgresql",
+      "file": "tools/postgresql.json",
+      "sha256": "cc0c5fc3f64a6f1794f8c8f127c51907cfd25fb54240625fa475160dabb65a15"
+    },
+    {
+      "id": "redis",
+      "file": "tools/redis.json",
+      "sha256": "f6788137080bc4af9c6638825e7ab1a29ab875682f9cab35cb8934fd38d6af08"
+    }
+  ]
+}

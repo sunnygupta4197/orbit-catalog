@@ -1,0 +1,32 @@
+{
+  "schema": 2,
+  "id": "apache",
+  "kind": "webserver",
+  "name": "Apache HTTP Server",
+  "website": "https://httpd.apache.org",
+  "description": "The Apache web server. An alternative to the built-in Caddy.",
+  "license": "Apache-2.0",
+  "system": [
+    {
+      "name": "Visual C++ Redistributable 2015-2022 (x64)",
+      "why": "Apache for Windows is built with it.",
+      "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "platforms": [
+        "windows-x64"
+      ]
+    }
+  ],
+  "versions": {
+    "2.4.66": {
+      "channel": "2.4",
+      "builds": {
+        "windows-x64": {
+          "url": "https://www.apachelounge.com/download/VS17/binaries/httpd-2.4.66-251206-win64-VS17.zip",
+          "sha256": "2cd1f349b6705e43e784e876a233eeb1a859fa6b8abc693a91f87b35a368f7f9",
+          "format": "zip",
+          "root": "Apache24"
+        }
+      }
+    }
+  }
+}

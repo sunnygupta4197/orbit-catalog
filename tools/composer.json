@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "id": "composer",
+  "kind": "tool",
+  "name": "Composer",
+  "website": "https://getcomposer.org",
+  "description": "Dependency manager for PHP. Used for frameworks and packages.",
+  "license": "MIT",
+  "requires": [
+    {
+      "component": "php"
+    }
+  ],
+  "versions": {
+    "2.11.4": {
+      "channel": "2.11",
+      "builds": {
+        "darwin-arm64": {
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "format": "file",
+          "file": "composer.phar"
+        },
+        "darwin-x64": {
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "format": "file",
+          "file": "composer.phar"
+        },
+        "linux-arm64": {
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "format": "file",
+          "file": "composer.phar"
+        },
+        "linux-x64": {
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "format": "file",
+          "file": "composer.phar"
+        },
+        "windows-x64": {
+          "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+          "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+          "format": "file",
+          "file": "composer.phar"
+        }
+      }
+    }
+  }
+}

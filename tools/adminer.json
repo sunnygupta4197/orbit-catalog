@@ -1,0 +1,51 @@
+{
+  "schema": 2,
+  "id": "adminer",
+  "kind": "tool",
+  "name": "Adminer",
+  "website": "https://www.adminer.org",
+  "description": "One-file database manager for MySQL, MariaDB and PostgreSQL.",
+  "license": "Apache-2.0 or GPL-2.0",
+  "requires": [
+    {
+      "component": "php"
+    }
+  ],
+  "versions": {
+    "6.3.1": {
+      "channel": "6.3",
+      "builds": {
+        "darwin-arm64": {
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1-en.php",
+          "sha256": "edf3afcf58db7d8b41edff76ec1664de7a20fa1878cab3d05357724283bf6216",
+          "format": "file",
+          "file": "adminer.php"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1-en.php",
+          "sha256": "edf3afcf58db7d8b41edff76ec1664de7a20fa1878cab3d05357724283bf6216",
+          "format": "file",
+          "file": "adminer.php"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1-en.php",
+          "sha256": "edf3afcf58db7d8b41edff76ec1664de7a20fa1878cab3d05357724283bf6216",
+          "format": "file",
+          "file": "adminer.php"
+        },
+        "linux-x64": {
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1-en.php",
+          "sha256": "edf3afcf58db7d8b41edff76ec1664de7a20fa1878cab3d05357724283bf6216",
+          "format": "file",
+          "file": "adminer.php"
+        },
+        "windows-x64": {
+          "url": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1-en.php",
+          "sha256": "edf3afcf58db7d8b41edff76ec1664de7a20fa1878cab3d05357724283bf6216",
+          "format": "file",
+          "file": "adminer.php"
+        }
+      }
+    }
+  }
+}

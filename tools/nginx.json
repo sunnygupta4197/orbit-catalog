@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "id": "nginx",
+  "kind": "webserver",
+  "name": "nginx",
+  "website": "https://nginx.org",
+  "description": "Web server and reverse proxy. An alternative to the built-in Caddy.",
+  "license": "BSD-2-Clause",
+  "versions": {
+    "1.30.8": {
+      "channel": "1.30",
+      "builds": {
+        "windows-x64": {
+          "url": "https://nginx.org/download/nginx-1.30.8.zip",
+          "sha256": "ccd0c03ff665d4534e6595e455624ededc9eeb11a81a6a128920fcc928be1151",
+          "format": "zip"
+        }
+      }
+    }
+  }
+}

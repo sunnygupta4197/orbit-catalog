@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "phpmyadmin",
+  "kind": "tool",
+  "name": "phpMyAdmin",
+  "website": "https://www.phpmyadmin.net",
+  "description": "Manage MySQL and MariaDB databases in the browser.",
+  "license": "GPL-2.0",
+  "requires": [
+    {
+      "component": "php"
+    }
+  ],
+  "versions": {
+    "5.2.3": {
+      "channel": "5.2",
+      "builds": {
+        "darwin-arm64": {
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+          "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+          "format": "zip"
+        },
+        "darwin-x64": {
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+          "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+          "format": "zip"
+        },
+        "linux-arm64": {
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+          "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+          "format": "zip"
+        },
+        "linux-x64": {
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+          "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+          "format": "zip"
+        },
+        "windows-x64": {
+          "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+          "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f",
+          "format": "zip"
+        }
+      }
+    }
+  }
+}
